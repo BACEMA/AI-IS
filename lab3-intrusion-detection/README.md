@@ -2,7 +2,7 @@
 
 Binary classification (Normal vs Attack) on UNSW-NB15.
 
-- **Notebook:** `LASTNAME_lab.ipynb`
+- **Notebook:** `CHAIKHOUKH_lab.ipynb`
 - **Models:** KNN, linear and RBF SVM, MLP
 - **Pipeline:** leakage-free preprocessing (stratified 80/20 split first, fold-local log1p, scaling, one-hot encoding)
 - **Dataset:** UNSW-NB15 (not included; download from the official source, UNSW Canberra)
